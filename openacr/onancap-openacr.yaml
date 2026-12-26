@@ -1,0 +1,26 @@
+# Machine-Readable GSA OpenACR Summary (Onan Capital Inc.)
+# For formal deliverable-specific VPAT 2.5 / OpenACR dossiers, verified institutional buyers
+# may request a signed compliance packet at https://www.onancap.com/accessibility
+title: "Onan Capital Inc — Public Institutional Accessibility & PDF/UA-1 Conformance Summary"
+product:
+  name: "Onan Capital Inc Document Remediation Deliverables & Procurement Portal"
+  version: "2027.1"
+  description: "SBA-certified SDVOSB institutional supplier offering 100% U.S.-based, zero-overlay WCAG 2.1/2.2 Level AA and ISO 14289-1 (PDF/UA-1) web and document remediation for government, K-12 schools, universities, hospitals, and senior living organizations."
+author:
+  name: "Christopher Onan, Chief Operations Officer"
+  company_name: "Onan Capital Inc"
+  address: "Nashville, TN 37211, United States"
+  email: "christopher.onan@onancap.com"
+  phone: "+1-615-587-3523"
+  website: "https://www.onancap.com/accessibility"
+report_date: "2026-12-26"
+last_modified_date: "2026-12-26"
+version: 1
+evaluation_methods_used: "Automated ISO 14289-1 (PDF/UA-1) validation plus manual assistive-technology verification (JAWS, NVDA, VoiceOver) performed exclusively by U.S.-based personnel with zero JavaScript overlay widgets."
+legal_disclaimer: "Provided for institutional Section 508, DOJ ADA Title II, and HHS Section 504 procurement verification. Signed deliverable-specific ACRs are issued directly to verified institutional buyers."
+catalog: "2.4-edition-wcag-2.1-508-en"
+standards:
+  - "Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA"
+  - "Web Content Accessibility Guidelines (WCAG) 2.2 Level A and AA"
+  - "Revised Section 508 Standards (36 CFR Part 1194)"
+  - "ISO 14289-1 (PDF/UA-1)"

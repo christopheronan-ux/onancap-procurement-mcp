@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.onancap/supplier",
+  "title": "Onan Capital Inc — SDVOSB Supply, ADA Remediation & Commercial AC Leasing Desk",
+  "description": "Zero-auth Streamable HTTP MCP server for SBA-certified SDVOSB Onan Capital Inc (CAGE 827Y8, UEI G8NFS5UCJ9F7, TIPS #260804, GHX Certified): medical/PPE catalog & OEM equivalents, safety expiration audits, DOJ ADA Title II / HHS Section 504 deadlines & free 5-PDF sample audits, commercial air conditioner/chiller leasing RFQs, and institutional PO intake.",
+  "version": "1.2.0",
+  "websiteUrl": "https://www.onancap.com",
+  "repository": {
+    "url": "https://github.com/christopheronan-ux/onancap-procurement-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.onancap.com/v1/ai/mcp"
+    }
+  ]
+}
